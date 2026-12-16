@@ -1,0 +1,20 @@
+{
+  "name": "files_com_mcp",
+  "package": "files-com-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة files_com_mcp للغة APL",
+  "description": "مكتبة files_com_mcp للغة APL. كلمات عربية للغة APL تلف حزمة files_com_mcp.",
+  "entry": "files_com_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "files-com-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "files_com_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-files_com_mcp"
+}
