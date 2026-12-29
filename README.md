@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة files_com_mcp للغة APL
 
 مكتبة files_com_mcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `files_com_mcp`.
